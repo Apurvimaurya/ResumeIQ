@@ -1,5 +1,8 @@
 # ResumeIQ — NLP-Based Resume Screening System
 
+
+🚀 **Live Demo:** [Try ResumeIQ Here](https://resumeiq-hpnfrtybn5ksrgkxgvcevw.streamlit.app/)
+
 ResumeIQ is an end-to-end NLP-powered resume screening system that analyzes how well a candidate’s resume matches a given job description.
 
 The system combines semantic text similarity and rule-based skill extraction to generate an explainable match score, helping recruiters or applicants quickly evaluate candidate-job fit.
@@ -39,19 +42,19 @@ This helps:
 ResumeIQ follows the pipeline below:
 
 Resume PDF
-↓
+->
 PDF Parsing
-↓
+->
 Text Preprocessing
-↓
+->
 TF-IDF Vectorization
 ↓
 Cosine Similarity Calculation
-↓
+->
 Skill Extraction
-↓
+->
 Hybrid Score Calculation
-↓
+->
 Final Match Score
 
 ---
@@ -69,6 +72,7 @@ Final Match Score
 * NumPy
 * Pandas
 * PyPDF2
+* nltk
 
 ### NLP Concepts Used
 
